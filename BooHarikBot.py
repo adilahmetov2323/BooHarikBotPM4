@@ -11,7 +11,7 @@ from aiogram.fsm.context import FSMContext
 
 import asyncio
 
-TOKEN = "ТВОЙ_ТОКЕН"
+TOKEN = "Чтобы построить мост нужен ТОКЕН. ТОКЕН Я НЕ ДАМ!"
 
 bot = Bot(token=TOKEN)
 dp = Dispatcher()
